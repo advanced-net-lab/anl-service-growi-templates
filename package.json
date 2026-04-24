@@ -1,0 +1,20 @@
+{
+  "name": "growi-plugin-templates-reseach",
+  "version": "1.0.0",
+  "description": "Template for an Research Plans and Notes",
+  "license": "MIT",
+  "keywords": [
+    "growi",
+    "growi-plugin"
+  ],
+  "type": "module",
+  "growiPlugin": {
+    "schemaVersion": "4",
+    "types": [
+      "template"
+    ],
+    "locales": [
+      "en_US", "ja_JP"
+    ]
+  }
+}
